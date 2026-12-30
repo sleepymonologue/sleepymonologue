@@ -1,6 +1,6 @@
 <div align="center">
-  <p>yawning...</p>
-  <h3>welcome to sleepy monologue ᶻ 𝗓 𐰁</h3>
+  <p>ִֶָ𓂃 ࣪˖ ִֶָ⬛་༘࿐⋆˚࿔ 𝐬𝐥𝐞𝐞𝐩... ˚⋆ִֶָ𓂃 ࣪˖ ִֶָ⬛་༘࿐</p>
+  <h1>welcome to sleepy monologue ᶻ 𝗓 𐰁</h1>
   <p><em>half awake, mostly dreaming, occasionally wandering around github.</em></p>
 </div>
 
@@ -73,7 +73,8 @@ Since I'm usually fast asleep or lost in a daydream, this whole corner of GitHub
 ---
 
 <div align="center">
-  <img src="https://giphy.com" width="400" alt="sleepy aesthetic gif" />
+  <img src="./%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%A1%E0%B8%B5%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%20886_20261230203308.png" width="400" alt="sleepy aesthetic image" />
   <br><br>
-  <p>ִֶָ𓂃 ࣪˖ ִֶָ⬛་༘࿐ <em>thanks for stopping by... don't wake me up</em> ᶻ 𝗓 𐰁</p>
+  <p>ִֶָ𓂃 ࣪˖ ִֶָ⬛་༘࿐ <em>It's you. again. Mr Observing. <em> </p>
 </div>
+
