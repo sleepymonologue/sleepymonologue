@@ -74,8 +74,6 @@ Since I'm usually fast asleep or lost in a daydream, this whole corner of GitHub
 
 <div align="center">
   <img src="https://giphy.com" width="400" alt="sleepy aesthetic gif" />
-  <br /><br />
-  <img src="https://komarev.com" alt="Profile Views" />
-  <br /><br />
+  <br><br>
   <p>ִֶָ𓂃 ࣪˖ ִֶָ⬛་༘࿐ <em>thanks for stopping by... don't wake me up</em> ᶻ 𝗓 𐰁</p>
 </div>
