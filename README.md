@@ -1,60 +1,81 @@
 <div align="center">
-  <img src="pony-town-Brushlue-lie-zzz-padded-toy341-4x.gif" alt="Blue Header Banner" width="410" />
+  <p>yawning...</p>
+  <h3>welcome to sleepy monologue ᶻ 𝗓 𐰁</h3>
+  <p><em>half awake, mostly dreaming, occasionally wandering around github.</em></p>
 </div>
 
-<h2 align="center">
-  $\color{#38BDF8}{\textsf{welcome!}}$
-</h2>
+---
 
-<p align="center">
-  $\color{#93C5FD}{\textsf{pt player \quad • \quad rp enjoyer \quad • \quad Lifelong Learner}}$
-</p>
+### 🌙 current status
+- 💤 **energy level:** 12% (running on naps and late-night thoughts)
+- 🎧 **vibe:** quiet monologues, dark mode everything, and zero rush
+- 🐈‍⬛ **currently doing:** overthinking at 2 AM or taking a well-deserved nap
+- 🔋 **battery:** `[██░░░░░░░░] 15% — low power mode enabled`
+- 🪧 **door sign:** *please knock softly, brain is still loading...*
 
 ---
 
-### $\color{#38BDF8}{\textsf{01 \quad About Me}}$
-
-> *“Building useful things, exploring new ideas, and keeping it simple.”*
-
-Welcome to my GitHub profile. I enjoy creating clean projects, experimenting with new tools, and documenting what I learn along the way.
-
----
-
-### $\color{#60A5FA}{\textsf{02 \quad Featured Projects}}$
-
-| Index | Project | Description
-| **01** | **Project Alpha** | A brief, clear summary of what this repository does and why it is useful.
-| **02** | **Project Beta** | A tool, script, or web app built to solve an everyday problem.
-| **03** | **Project Gamma** | An experimental sandbox or guide documenting a specific topic.
-| **04** | **Personal Site** | My custom-built corner of the web with notes, links, and updates.
+### 👀 about my bestie & profile guardian
+Since I'm usually fast asleep or lost in a daydream, this whole corner of GitHub is watched over and set up by my friend **[@MrObserving](https://github.com/MrObserving)**!
+- 🔭 **their role:** keeping an eye on things while i nap
+- 🤝 **connection:** official partner-in-crime & the reason this README exists
+- 🛡️ **tech support:** handles the setup so i can stay cozy
+- 💬 **note:** if i don't reply, go bother [@MrObserving](https://github.com/MrObserving) instead 👀
 
 ---
 
-### $\color{#7DD3FC}{\textsf{03 \quad Skills and Interests}}$
+### 🪐 things i like
+- 🌑 late-night playlists & rainy day aesthetics
+- 📖 random monologues & daydreaming
+- 🎨 collecting cool little corners of the internet
+- 🛌 pressing snooze at least five times
+- 🍵 warm tea & midnight snacks
+- 🕯️ quiet nights with zero notifications
 
-* **Core Stack:** Web development, scripting, version control, and responsive layouts.
-* **Workflow:** Focused on readable code, lightweight design, and practical documentation.
-* **Outside of Code:** Music, gaming, design inspiration, and exploring creative communities.
+---
+
+### 🎒 everyday survival kit
+- 🎧 noise-canceling headphones (for ignoring the world)
+- 🧣 oversized hoodie & an extra blanket
+- 🍪 a stash of midnight snacks within arm's reach
+- 📱 47 open browser tabs i'll "read tomorrow"
+
+---
+
+### 🕰️ daily routine (approx.)
+
+| Time | Activity |
+| :--- | :--- |
+| **08:00 AM** | ignoring alarm #1, #2, and #3 |
+| **02:00 PM** | finally functioning (barely) |
+| **06:00 PM** | considering a "quick 20-minute nap" |
+| **08:00 PM** | staring at the ceiling & listening to music |
+| **02:30 AM** | wide awake having deep monologues |
+
+---
+
+### ☁️ internal weather forecast
+```text
+  condition   : 99% chance of brain fog & heavy naps
+  temperature : cozy blanket weather (do not disturb)
+  visibility  : low — currently hiding from responsibilities
+  advisory    : approach slowly with snacks or warm tea
+```
+
+---
+
+### 🪄 how to summon me
+- 🍪 **offer snacks:** works 90% of the time
+- 🎵 **send a good late-night song:** instant attention
+- ☀️ **message before noon:** will likely be ignored until sunset
+- 🕵️ **emergency contact:** ping [@MrObserving](https://github.com/MrObserving) to wake me up
+
+---
 
 <div align="center">
-  <img src="sparkles6.gif" alt="Blue Header Banner" width="680" />
+  <img src="https://giphy.com" width="400" alt="sleepy aesthetic gif" />
+  <br /><br />
+  <img src="https://komarev.com" alt="Profile Views" />
+  <br /><br />
+  <p>ִֶָ𓂃 ࣪˖ ִֶָ⬛་༘࿐ <em>thanks for stopping by... don't wake me up</em> ᶻ 𝗓 𐰁</p>
 </div>
-
-<div align="center">
-  <img src="719c9845.gif" alt="Blue Header Banner" width="410" />
-</div>
-
-> [!NOTE]
-> Currently working on new character designs and web pages.
-
-<details>
-<summary><b>Click to open a secret message</b></summary>
-<br>
-Thanks for checking out my profile. Stay creative and have fun building things!
-</details>
-
-<p align="center">
-  <img src="windows.gif" alt="Profile Views" />
-</p>
-
-
